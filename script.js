@@ -113,3 +113,33 @@ if (mobilityForm) {
     });
 
 }
+
+const mobilityForm = document.getElementById("mobility-form");
+
+if (mobilityForm) {
+
+    mobilityForm.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        if (!mobilityForm.checkValidity()) {
+            mobilityForm.reportValidity();
+            return;
+        }
+
+        mobilityForm.innerHTML = `
+            <div class="success-message">
+                <span>🌿</span>
+                <h3>Thank you for participating!</h3>
+                <p>Your journey matters. Together, we can cultivate
+                a more connected and sustainable community.</p>
+                <button onclick="location.reload()">
+                    Back to Digital Bloom ↗
+                </button>
+            </div>
+        `;
+
+    });
+
+}
+
