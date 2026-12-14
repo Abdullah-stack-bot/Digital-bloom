@@ -977,3 +977,34 @@ h2 {
     }
 }
 
+
+.success-message {
+    text-align: center;
+    padding: 55px 15px;
+}
+
+.success-message span {
+    font-size: 55px;
+}
+
+.success-message h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--forest);
+    font-size: 32px;
+    margin: 20px 0;
+}
+
+.success-message p {
+    color: #788578;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.success-message button {
+    border: none;
+    border-radius: 30px;
+    background: var(--forest);
+    color: white;
+    padding: 15px 25px;
+}
