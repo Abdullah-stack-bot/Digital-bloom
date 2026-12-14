@@ -96,3 +96,20 @@ revealElements.forEach(element => {
 // INITIALISE
 
 updateProgress();
+
+// STUDENT MOBILITY SURVEY
+
+const mobilityForm = document.getElementById("mobility-form");
+
+if (mobilityForm) {
+
+    mobilityForm.addEventListener("submit", function(event) {
+
+        if (!mobilityForm.checkValidity()) {
+            event.preventDefault();
+            mobilityForm.reportValidity();
+        }
+
+    });
+
+}
