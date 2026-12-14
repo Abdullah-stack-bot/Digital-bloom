@@ -254,6 +254,139 @@
     </section>
 
 
+<!-- STUDENT MOBILITY SURVEY -->
+
+<section class="mobility-section" id="mobility">
+
+    <div class="mobility-heading">
+        <p class="eyebrow">05 — LET'S MAP OUR COMMUNITY</p>
+
+        <h2>Where does your<br><i>journey begin?</i></h2>
+
+        <p>
+            Every day, students travel from different corners of the city
+            to reach school. Help us understand our commuting patterns
+            and explore opportunities for a more connected journey.
+        </p>
+
+        <span class="mobility-flower">✿</span>
+    </div>
+
+
+    <div class="mobility-form-container">
+
+        <div class="form-heading">
+            <span class="card-tag">STUDENT MOBILITY SURVEY · 2026</span>
+            <h3>Tell us a little about your journey.</h3>
+            <p>All fields marked with * are required.</p>
+        </div>
+
+
+        <!-- Replace the action URL with your form collection endpoint -->
+        <form id="mobility-form"
+              action="https://formspree.io/f/YOUR_FORM_ID"
+              method="POST">
+
+            <input type="hidden" name="_subject"
+                   value="Digital Bloom - Student Mobility Survey">
+
+            <div class="form-grid">
+
+                <div class="form-field">
+                    <label for="student-name">Name (optional)</label>
+                    <input type="text"
+                           id="student-name"
+                           name="Name"
+                           placeholder="Your name">
+                </div>
+
+                <div class="form-field">
+                    <label for="age">Age group *</label>
+                    <select id="age" name="Age group" required>
+                        <option value="">Select your age group</option>
+                        <option>Under 14</option>
+                        <option>14–15</option>
+                        <option>16–17</option>
+                        <option>18 or above</option>
+                    </select>
+                </div>
+
+                <div class="form-field full-field">
+                    <label for="area">Residential area / locality *</label>
+                    <input type="text"
+                           id="area"
+                           name="Residential area"
+                           placeholder="e.g. Johar Town, DHA, Model Town"
+                           required>
+                    <small>Please enter your neighbourhood, not your home address.</small>
+                </div>
+
+                <div class="form-field full-field">
+                    <label for="transport">How do you usually travel to school? *</label>
+                    <select id="transport" name="Transport mode" required>
+                        <option value="">Choose your mode of transport</option>
+                        <option>Private car</option>
+                        <option>Motorcycle</option>
+                        <option>School transport</option>
+                        <option>Public transport</option>
+                        <option>Carpool / shared ride</option>
+                        <option>Walking / cycling</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="vehicle">Vehicle type</label>
+                    <select id="vehicle" name="Vehicle type">
+                        <option value="">Select vehicle</option>
+                        <option>Car</option>
+                        <option>Motorcycle</option>
+                        <option>Van</option>
+                        <option>Bus</option>
+                        <option>Other</option>
+                        <option>Not applicable</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="seats">Additional seating capacity *</label>
+                    <select id="seats" name="Additional seats" required>
+                        <option value="">Select availability</option>
+                        <option>0 — No additional seats</option>
+                        <option>1 additional seat</option>
+                        <option>2 additional seats</option>
+                        <option>3 additional seats</option>
+                        <option>4 or more additional seats</option>
+                        <option>Not applicable</option>
+                    </select>
+                    <small>Count only seats you could genuinely offer to share.</small>
+                </div>
+
+            </div>
+
+            <div class="survey-consent">
+                <label>
+                    <input type="checkbox" required>
+                    <span>I understand that my responses will be used for
+                    an aggregated student commuting survey.</span>
+                </label>
+            </div>
+
+            <button type="submit" class="survey-submit">
+                Submit my response ↗
+            </button>
+
+            <p class="form-note">
+                Your participation is voluntary. Please do not provide
+                personal addresses or other sensitive information.
+            </p>
+
+        </form>
+
+    </div>
+
+</section>
+
     <!-- FINAL MESSAGE -->
     <section class="closing-section">
         <div class="closing-content reveal">
