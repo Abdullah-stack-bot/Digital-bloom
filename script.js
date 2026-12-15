@@ -97,22 +97,8 @@ revealElements.forEach(element => {
 
 updateProgress();
 
+
 // STUDENT MOBILITY SURVEY
-
-const mobilityForm = document.getElementById("mobility-form");
-
-if (mobilityForm) {
-
-    mobilityForm.addEventListener("submit", function(event) {
-
-        if (!mobilityForm.checkValidity()) {
-            event.preventDefault();
-            mobilityForm.reportValidity();
-        }
-
-    });
-
-}
 
 const mobilityForm = document.getElementById("mobility-form");
 
@@ -133,13 +119,15 @@ if (mobilityForm) {
                 <h3>Thank you for participating!</h3>
                 <p>Your journey matters. Together, we can cultivate
                 a more connected and sustainable community.</p>
-                <button onclick="location.reload()">
+                <button type="button" onclick="location.reload()">
                     Back to Digital Bloom ↗
                 </button>
             </div>
         `;
 
     });
+
+}
 
 }
 
